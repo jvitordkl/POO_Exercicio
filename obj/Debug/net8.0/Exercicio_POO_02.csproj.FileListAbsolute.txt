@@ -1,0 +1,14 @@
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\bin\Debug\net8.0\Exercicio_POO_02.exe
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\bin\Debug\net8.0\Exercicio_POO_02.deps.json
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\bin\Debug\net8.0\Exercicio_POO_02.runtimeconfig.json
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\bin\Debug\net8.0\Exercicio_POO_02.dll
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\bin\Debug\net8.0\Exercicio_POO_02.pdb
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.AssemblyInfoInputs.cache
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.AssemblyInfo.cs
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.dll
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\refint\Exercicio_POO_02.dll
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.pdb
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\Exercicio_POO_02.genruntimeconfig.cache
+C:\Users\Vitor\Desktop\POO\Exercicio_POO_02\obj\Debug\net8.0\ref\Exercicio_POO_02.dll
